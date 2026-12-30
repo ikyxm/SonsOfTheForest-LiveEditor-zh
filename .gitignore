@@ -1,0 +1,18 @@
+# 构建输出
+bin/
+obj/
+dist/
+_build/
+*.user
+
+# 反编译产物（见上游说明：含游戏版权代码，不提交）
+tools/decompile/out/
+tools/decompile/Il2CppDumper/
+tools/decompile/*.zip
+
+# 本地状态
+gamedir.txt
+.claude/
+*.log
+*.pdb
+LiveEditor.port
